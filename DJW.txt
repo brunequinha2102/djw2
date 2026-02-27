@@ -1,0 +1,8 @@
+VARIAVEL
+let //usa menos dados
+var // usa mais dados, mas é mais rápido
+const // constante, uma variavel que não muda muito 
+
+
+var ctx = canvas.getContext("2d");
+//ctx é usado com getContext onde indica se o quadro sera 2d ou 3d
